@@ -1,0 +1,6 @@
+warehouse_id,warehouse_name,city,state,country,warehouse_type
+1,Distribution Center 1,New York,NY,United States,Regional
+2,Distribution Center 2,Dallas,TX,United States,Regional
+3,Distribution Center 3,Chicago,IL,United States,Regional
+4,Distribution Center 4,Toronto,ON,Canada,Regional
+5,Distribution Center 5,London,ENG,United Kingdom,Regional

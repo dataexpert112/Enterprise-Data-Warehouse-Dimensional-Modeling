@@ -1,0 +1,21 @@
+name: enterprise_warehouse
+version: 1.0.0
+config-version: 2
+profile: enterprise_warehouse
+
+model-paths: ["models"]
+snapshot-paths: ["snapshots"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+
+models:
+  enterprise_warehouse:
+    +materialized: table
+    staging:
+      +schema: staging
+    dimensions:
+      +schema: dimensions
+    facts:
+      +schema: facts
+    marts:
+      +schema: analytics

@@ -1,0 +1,501 @@
+customer_id,first_name,last_name,email,phone,gender,date_of_birth,city,state,country,postal_code,customer_segment,registration_date,updated_at
+1,Sofia,Garcia,customer1@example.com,+1-555-0001,Non-binary,1969-12-09,New York,NY,United States,10001,Consumer,2023-09-08,2023-09-08 00:00:00+00:00
+2,Mateo,Smith,customer2@example.com,+1-555-0002,Female,1973-10-14,London,ENG,United Kingdom,10002,Consumer,2023-02-02,2023-02-02 00:00:00+00:00
+3,Zoe,Martinez,customer3@example.com,+1-555-0003,Female,1969-09-07,London,ENG,United Kingdom,10003,Premium,2024-10-27,2024-10-27 00:00:00+00:00
+4,Mia,Brown,customer4@example.com,+1-555-0004,Male,1985-01-25,Toronto,ON,Canada,10004,Premium,2023-06-13,2023-06-13 00:00:00+00:00
+5,Mateo,Brown,customer5@example.com,+1-555-0005,Male,1981-06-04,Dallas,TX,United States,10005,Small Business,2023-04-05,2023-04-05 00:00:00+00:00
+6,Mateo,Martinez,customer6@example.com,+1-555-0006,Female,1984-01-24,London,ENG,United Kingdom,10006,Premium,2024-04-15,2024-04-15 00:00:00+00:00
+7,Noah,Garcia,customer7@example.com,+1-555-0007,Female,1986-11-20,London,ENG,United Kingdom,10007,Premium,2024-01-06,2024-01-06 00:00:00+00:00
+8,Mia,Johnson,customer8@example.com,+1-555-0008,Male,1986-02-28,Dallas,TX,United States,10008,Consumer,2023-08-27,2023-08-27 00:00:00+00:00
+9,Emma,Garcia,customer9@example.com,+1-555-0009,Non-binary,1978-06-12,Chicago,IL,United States,10009,Premium,2023-08-03,2023-08-03 00:00:00+00:00
+10,Mia,Johnson,customer10@example.com,+1-555-0010,Non-binary,2002-12-08,Dallas,TX,United States,10010,Small Business,2023-06-17,2023-06-17 00:00:00+00:00
+11,Avery,Brown,customer11@example.com,+1-555-0011,Male,1982-11-11,London,ENG,United Kingdom,10011,Consumer,2023-02-27,2023-02-27 00:00:00+00:00
+12,Lucas,Martinez,customer12@example.com,+1-555-0012,Non-binary,1972-04-19,Chicago,IL,United States,10012,Consumer,2023-11-19,2023-11-19 00:00:00+00:00
+13,Zoe,Wilson,customer13@example.com,+1-555-0013,Male,1977-05-05,Toronto,ON,Canada,10013,Premium,2023-09-10,2023-09-10 00:00:00+00:00
+14,Sofia,Wilson,customer14@example.com,+1-555-0014,Male,1995-10-13,London,ENG,United Kingdom,10014,Consumer,2024-01-06,2024-01-06 00:00:00+00:00
+15,Mia,Lee,customer15@example.com,+1-555-0015,Female,1971-02-05,New York,NY,United States,10015,Consumer,2024-10-04,2024-10-04 00:00:00+00:00
+16,Zoe,Patel,customer16@example.com,+1-555-0016,Non-binary,1992-10-15,Toronto,ON,Canada,10016,Small Business,2024-06-25,2024-06-25 00:00:00+00:00
+17,Mateo,Johnson,customer17@example.com,+1-555-0017,Male,2002-05-25,New York,NY,United States,10017,Small Business,2024-10-18,2024-10-18 00:00:00+00:00
+18,Sofia,Wilson,customer18@example.com,+1-555-0018,Female,1997-01-24,Dallas,TX,United States,10018,Premium,2023-09-27,2023-09-27 00:00:00+00:00
+19,Sofia,Wilson,customer19@example.com,+1-555-0019,Non-binary,2000-10-07,Chicago,IL,United States,10019,Small Business,2023-06-06,2023-06-06 00:00:00+00:00
+20,Emma,Smith,customer20@example.com,+1-555-0020,Female,1988-08-01,New York,NY,United States,10020,Small Business,2023-04-25,2023-04-25 00:00:00+00:00
+21,Zoe,Kim,customer21@example.com,+1-555-0021,Female,1973-02-24,Dallas,TX,United States,10021,Consumer,2024-05-12,2024-05-12 00:00:00+00:00
+22,Mia,Smith,customer22@example.com,+1-555-0022,Non-binary,2003-03-09,Toronto,ON,Canada,10022,Premium,2024-06-24,2024-06-24 00:00:00+00:00
+23,Lucas,Wilson,customer23@example.com,+1-555-0023,Male,1987-07-22,Dallas,TX,United States,10023,Small Business,2024-10-27,2024-10-27 00:00:00+00:00
+24,Ethan,Wilson,customer24@example.com,+1-555-0024,Female,1983-04-03,New York,NY,United States,10024,Consumer,2023-12-13,2023-12-13 00:00:00+00:00
+25,Avery,Smith,customer25@example.com,+1-555-0025,Female,1982-01-03,London,ENG,United Kingdom,10025,Premium,2024-12-25,2024-12-25 00:00:00+00:00
+26,Lucas,Smith,customer26@example.com,+1-555-0026,Non-binary,1989-02-17,New York,NY,United States,10026,Small Business,2023-09-01,2023-09-01 00:00:00+00:00
+27,Noah,Garcia,customer27@example.com,+1-555-0027,Female,1998-04-26,Dallas,TX,United States,10027,Small Business,2024-04-29,2024-04-29 00:00:00+00:00
+28,Avery,Garcia,customer28@example.com,+1-555-0028,Female,1990-07-14,Toronto,ON,Canada,10028,Premium,2024-04-23,2024-04-23 00:00:00+00:00
+29,Zoe,Davis,customer29@example.com,+1-555-0029,Female,1989-02-08,Toronto,ON,Canada,10029,Consumer,2023-07-16,2023-07-16 00:00:00+00:00
+30,Lucas,Wilson,customer30@example.com,+1-555-0030,Female,1979-05-15,Toronto,ON,Canada,10030,Consumer,2023-09-13,2023-09-13 00:00:00+00:00
+31,Mia,Davis,customer31@example.com,+1-555-0031,Male,2002-01-03,New York,NY,United States,10031,Consumer,2023-08-31,2023-08-31 00:00:00+00:00
+32,Mia,Johnson,customer32@example.com,+1-555-0032,Male,1993-01-06,Dallas,TX,United States,10032,Consumer,2024-01-24,2024-01-24 00:00:00+00:00
+33,Lucas,Kim,customer33@example.com,+1-555-0033,Female,1995-12-24,Chicago,IL,United States,10033,Premium,2024-07-23,2024-07-23 00:00:00+00:00
+34,Liam,Patel,customer34@example.com,+1-555-0034,Female,1981-01-19,Chicago,IL,United States,10034,Consumer,2024-07-09,2024-07-09 00:00:00+00:00
+35,Avery,Wilson,customer35@example.com,+1-555-0035,Female,1998-09-28,London,ENG,United Kingdom,10035,Consumer,2024-06-27,2024-06-27 00:00:00+00:00
+36,Mia,Garcia,customer36@example.com,+1-555-0036,Non-binary,1972-10-03,Dallas,TX,United States,10036,Consumer,2024-11-22,2024-11-22 00:00:00+00:00
+37,Ethan,Lee,customer37@example.com,+1-555-0037,Non-binary,1970-10-03,Dallas,TX,United States,10037,Premium,2024-03-05,2024-03-05 00:00:00+00:00
+38,Emma,Martinez,customer38@example.com,+1-555-0038,Female,1984-04-22,Chicago,IL,United States,10038,Consumer,2023-11-18,2023-11-18 00:00:00+00:00
+39,Lucas,Lee,customer39@example.com,+1-555-0039,Non-binary,1997-06-25,Chicago,IL,United States,10039,Consumer,2023-03-16,2023-03-16 00:00:00+00:00
+40,Sofia,Brown,customer40@example.com,+1-555-0040,Female,1972-09-07,New York,NY,United States,10040,Small Business,2024-06-02,2024-06-02 00:00:00+00:00
+41,Emma,Lee,customer41@example.com,+1-555-0041,Non-binary,1991-05-06,Dallas,TX,United States,10041,Premium,2024-03-24,2024-03-24 00:00:00+00:00
+42,Mateo,Kim,customer42@example.com,+1-555-0042,Male,1968-11-27,London,ENG,United Kingdom,10042,Small Business,2024-07-21,2024-07-21 00:00:00+00:00
+43,Emma,Lee,customer43@example.com,+1-555-0043,Female,1974-12-18,New York,NY,United States,10043,Small Business,2023-06-09,2023-06-09 00:00:00+00:00
+44,Lucas,Johnson,customer44@example.com,+1-555-0044,Female,1981-11-21,Chicago,IL,United States,10044,Premium,2023-09-28,2023-09-28 00:00:00+00:00
+45,Sofia,Johnson,customer45@example.com,+1-555-0045,Female,1995-05-02,New York,NY,United States,10045,Small Business,2023-01-04,2023-01-04 00:00:00+00:00
+46,Mateo,Garcia,customer46@example.com,+1-555-0046,Non-binary,2003-12-14,Toronto,ON,Canada,10046,Consumer,2024-07-28,2024-07-28 00:00:00+00:00
+47,Zoe,Kim,customer47@example.com,+1-555-0047,Male,2002-01-27,Dallas,TX,United States,10047,Premium,2024-01-14,2024-01-14 00:00:00+00:00
+48,Noah,Smith,customer48@example.com,+1-555-0048,Non-binary,1970-05-12,Dallas,TX,United States,10048,Small Business,2023-02-10,2023-02-10 00:00:00+00:00
+49,Sofia,Smith,customer49@example.com,+1-555-0049,Female,1990-09-28,New York,NY,United States,10049,Premium,2024-02-21,2024-02-21 00:00:00+00:00
+50,Noah,Johnson,customer50@example.com,+1-555-0050,Female,1994-01-06,Dallas,TX,United States,10050,Small Business,2023-12-07,2023-12-07 00:00:00+00:00
+51,Noah,Davis,customer51@example.com,+1-555-0051,Male,1992-01-28,New York,NY,United States,10051,Consumer,2024-04-26,2024-04-26 00:00:00+00:00
+52,Mia,Brown,customer52@example.com,+1-555-0052,Male,1982-04-01,Chicago,IL,United States,10052,Consumer,2024-11-06,2024-11-06 00:00:00+00:00
+53,Zoe,Brown,customer53@example.com,+1-555-0053,Female,1985-06-21,New York,NY,United States,10053,Small Business,2024-06-05,2024-06-05 00:00:00+00:00
+54,Mateo,Lee,customer54@example.com,+1-555-0054,Male,1984-03-19,New York,NY,United States,10054,Consumer,2023-09-29,2023-09-29 00:00:00+00:00
+55,Mia,Lee,customer55@example.com,+1-555-0055,Female,1988-07-20,Chicago,IL,United States,10055,Consumer,2024-06-07,2024-06-07 00:00:00+00:00
+56,Zoe,Smith,customer56@example.com,+1-555-0056,Male,1970-12-14,Chicago,IL,United States,10056,Premium,2023-01-02,2023-01-02 00:00:00+00:00
+57,Mateo,Johnson,customer57@example.com,+1-555-0057,Non-binary,1972-11-11,Toronto,ON,Canada,10057,Small Business,2024-09-30,2024-09-30 00:00:00+00:00
+58,Zoe,Kim,customer58@example.com,+1-555-0058,Female,1994-06-13,Chicago,IL,United States,10058,Small Business,2024-12-14,2024-12-14 00:00:00+00:00
+59,Ethan,Johnson,customer59@example.com,+1-555-0059,Male,1992-11-24,Toronto,ON,Canada,10059,Premium,2023-06-28,2023-06-28 00:00:00+00:00
+60,Ethan,Lee,customer60@example.com,+1-555-0060,Non-binary,1968-05-10,London,ENG,United Kingdom,10060,Small Business,2023-08-04,2023-08-04 00:00:00+00:00
+61,Zoe,Davis,customer61@example.com,+1-555-0061,Non-binary,1997-08-15,Chicago,IL,United States,10061,Consumer,2024-11-22,2024-11-22 00:00:00+00:00
+62,Ethan,Brown,customer62@example.com,+1-555-0062,Female,1973-05-17,Dallas,TX,United States,10062,Premium,2024-11-10,2024-11-10 00:00:00+00:00
+63,Avery,Patel,customer63@example.com,+1-555-0063,Female,1987-04-26,Dallas,TX,United States,10063,Consumer,2023-07-23,2023-07-23 00:00:00+00:00
+64,Noah,Martinez,customer64@example.com,+1-555-0064,Male,1972-08-14,Toronto,ON,Canada,10064,Premium,2024-10-06,2024-10-06 00:00:00+00:00
+65,Mateo,Martinez,customer65@example.com,+1-555-0065,Female,1983-03-21,Toronto,ON,Canada,10065,Consumer,2024-12-05,2024-12-05 00:00:00+00:00
+66,Mateo,Davis,customer66@example.com,+1-555-0066,Female,2001-08-02,Dallas,TX,United States,10066,Consumer,2024-07-24,2024-07-24 00:00:00+00:00
+67,Ethan,Wilson,customer67@example.com,+1-555-0067,Male,2001-09-20,Toronto,ON,Canada,10067,Small Business,2023-11-21,2023-11-21 00:00:00+00:00
+68,Emma,Smith,customer68@example.com,+1-555-0068,Non-binary,1996-03-24,London,ENG,United Kingdom,10068,Small Business,2024-05-01,2024-05-01 00:00:00+00:00
+69,Lucas,Garcia,customer69@example.com,+1-555-0069,Non-binary,2001-08-21,Chicago,IL,United States,10069,Small Business,2023-09-02,2023-09-02 00:00:00+00:00
+70,Mateo,Kim,customer70@example.com,+1-555-0070,Female,1983-05-11,Chicago,IL,United States,10070,Premium,2023-11-24,2023-11-24 00:00:00+00:00
+71,Mateo,Martinez,customer71@example.com,+1-555-0071,Male,1992-12-05,Dallas,TX,United States,10071,Consumer,2024-12-24,2024-12-24 00:00:00+00:00
+72,Mia,Martinez,customer72@example.com,+1-555-0072,Non-binary,2002-08-14,Chicago,IL,United States,10072,Consumer,2023-03-05,2023-03-05 00:00:00+00:00
+73,Mia,Martinez,customer73@example.com,+1-555-0073,Non-binary,1992-08-01,New York,NY,United States,10073,Small Business,2023-12-27,2023-12-27 00:00:00+00:00
+74,Lucas,Patel,customer74@example.com,+1-555-0074,Male,1982-08-08,London,ENG,United Kingdom,10074,Small Business,2023-10-07,2023-10-07 00:00:00+00:00
+75,Ethan,Wilson,customer75@example.com,+1-555-0075,Female,1993-12-06,Chicago,IL,United States,10075,Consumer,2024-04-23,2024-04-23 00:00:00+00:00
+76,Lucas,Kim,customer76@example.com,+1-555-0076,Female,1969-02-21,Toronto,ON,Canada,10076,Consumer,2024-03-14,2024-03-14 00:00:00+00:00
+77,Liam,Martinez,customer77@example.com,+1-555-0077,Male,1992-06-07,Chicago,IL,United States,10077,Small Business,2024-04-10,2024-04-10 00:00:00+00:00
+78,Zoe,Patel,customer78@example.com,+1-555-0078,Male,1984-02-16,Toronto,ON,Canada,10078,Premium,2023-01-20,2023-01-20 00:00:00+00:00
+79,Noah,Patel,customer79@example.com,+1-555-0079,Non-binary,1972-11-02,Dallas,TX,United States,10079,Consumer,2023-02-01,2023-02-01 00:00:00+00:00
+80,Ethan,Smith,customer80@example.com,+1-555-0080,Male,1983-03-16,Dallas,TX,United States,10080,Consumer,2024-11-16,2024-11-16 00:00:00+00:00
+81,Mateo,Kim,customer81@example.com,+1-555-0081,Male,1991-03-20,Chicago,IL,United States,10081,Premium,2024-09-13,2024-09-13 00:00:00+00:00
+82,Mia,Smith,customer82@example.com,+1-555-0082,Female,1969-05-19,New York,NY,United States,10082,Small Business,2024-11-24,2024-11-24 00:00:00+00:00
+83,Ethan,Garcia,customer83@example.com,+1-555-0083,Non-binary,1983-02-23,London,ENG,United Kingdom,10083,Premium,2023-11-05,2023-11-05 00:00:00+00:00
+84,Mateo,Wilson,customer84@example.com,+1-555-0084,Non-binary,1990-09-14,New York,NY,United States,10084,Small Business,2024-11-08,2024-11-08 00:00:00+00:00
+85,Mia,Brown,customer85@example.com,+1-555-0085,Non-binary,1968-07-27,Chicago,IL,United States,10085,Consumer,2024-05-16,2024-05-16 00:00:00+00:00
+86,Emma,Lee,customer86@example.com,+1-555-0086,Non-binary,1977-07-06,Toronto,ON,Canada,10086,Premium,2024-06-18,2024-06-18 00:00:00+00:00
+87,Liam,Smith,customer87@example.com,+1-555-0087,Female,1997-07-27,Toronto,ON,Canada,10087,Small Business,2024-08-29,2024-08-29 00:00:00+00:00
+88,Ethan,Martinez,customer88@example.com,+1-555-0088,Male,1996-04-25,Chicago,IL,United States,10088,Premium,2024-04-20,2024-04-20 00:00:00+00:00
+89,Liam,Johnson,customer89@example.com,+1-555-0089,Male,1999-06-06,New York,NY,United States,10089,Consumer,2024-05-14,2024-05-14 00:00:00+00:00
+90,Mateo,Smith,customer90@example.com,+1-555-0090,Non-binary,1985-09-01,Chicago,IL,United States,10090,Consumer,2024-06-13,2024-06-13 00:00:00+00:00
+91,Lucas,Davis,customer91@example.com,+1-555-0091,Male,1999-09-25,Toronto,ON,Canada,10091,Premium,2023-09-04,2023-09-04 00:00:00+00:00
+92,Noah,Johnson,customer92@example.com,+1-555-0092,Non-binary,1973-05-08,New York,NY,United States,10092,Premium,2024-02-19,2024-02-19 00:00:00+00:00
+93,Mia,Wilson,customer93@example.com,+1-555-0093,Male,1991-08-18,London,ENG,United Kingdom,10093,Small Business,2024-06-27,2024-06-27 00:00:00+00:00
+94,Mateo,Smith,customer94@example.com,+1-555-0094,Male,1997-05-10,Chicago,IL,United States,10094,Consumer,2023-09-15,2023-09-15 00:00:00+00:00
+95,Lucas,Johnson,customer95@example.com,+1-555-0095,Non-binary,2002-12-06,New York,NY,United States,10095,Consumer,2023-07-16,2023-07-16 00:00:00+00:00
+96,Emma,Smith,customer96@example.com,+1-555-0096,Male,2001-10-10,London,ENG,United Kingdom,10096,Consumer,2023-04-13,2023-04-13 00:00:00+00:00
+97,Emma,Patel,customer97@example.com,+1-555-0097,Female,1987-01-23,Dallas,TX,United States,10097,Consumer,2024-06-30,2024-06-30 00:00:00+00:00
+98,Mateo,Patel,customer98@example.com,+1-555-0098,Non-binary,1986-12-05,London,ENG,United Kingdom,10098,Small Business,2024-10-15,2024-10-15 00:00:00+00:00
+99,Avery,Johnson,customer99@example.com,+1-555-0099,Male,1998-08-15,Chicago,IL,United States,10099,Consumer,2023-12-15,2023-12-15 00:00:00+00:00
+100,Avery,Kim,customer100@example.com,+1-555-0100,Female,1972-07-16,New York,NY,United States,10100,Premium,2023-03-17,2023-03-17 00:00:00+00:00
+101,Mia,Lee,customer101@example.com,+1-555-0101,Non-binary,1987-02-08,London,ENG,United Kingdom,10101,Premium,2023-05-02,2023-05-02 00:00:00+00:00
+102,Emma,Lee,customer102@example.com,+1-555-0102,Male,1982-09-13,London,ENG,United Kingdom,10102,Small Business,2024-04-06,2024-04-06 00:00:00+00:00
+103,Noah,Johnson,customer103@example.com,+1-555-0103,Non-binary,1971-10-24,Chicago,IL,United States,10103,Consumer,2023-04-12,2023-04-12 00:00:00+00:00
+104,Sofia,Patel,customer104@example.com,+1-555-0104,Male,1978-04-06,New York,NY,United States,10104,Consumer,2024-07-19,2024-07-19 00:00:00+00:00
+105,Emma,Davis,customer105@example.com,+1-555-0105,Female,1998-05-02,Toronto,ON,Canada,10105,Small Business,2023-08-26,2023-08-26 00:00:00+00:00
+106,Mia,Garcia,customer106@example.com,+1-555-0106,Non-binary,1984-11-19,Dallas,TX,United States,10106,Consumer,2024-11-08,2024-11-08 00:00:00+00:00
+107,Avery,Kim,customer107@example.com,+1-555-0107,Male,1977-05-27,Dallas,TX,United States,10107,Consumer,2023-05-26,2023-05-26 00:00:00+00:00
+108,Emma,Martinez,customer108@example.com,+1-555-0108,Male,1986-08-04,London,ENG,United Kingdom,10108,Premium,2024-04-24,2024-04-24 00:00:00+00:00
+109,Avery,Martinez,customer109@example.com,+1-555-0109,Non-binary,2002-08-15,London,ENG,United Kingdom,10109,Premium,2023-03-24,2023-03-24 00:00:00+00:00
+110,Ethan,Lee,customer110@example.com,+1-555-0110,Female,1984-01-03,Chicago,IL,United States,10110,Premium,2023-08-23,2023-08-23 00:00:00+00:00
+111,Lucas,Johnson,customer111@example.com,+1-555-0111,Female,1970-03-16,Chicago,IL,United States,10111,Premium,2024-06-15,2024-06-15 00:00:00+00:00
+112,Lucas,Brown,customer112@example.com,+1-555-0112,Male,1995-11-27,London,ENG,United Kingdom,10112,Consumer,2024-05-18,2024-05-18 00:00:00+00:00
+113,Mia,Davis,customer113@example.com,+1-555-0113,Male,1988-11-04,Chicago,IL,United States,10113,Small Business,2023-06-14,2023-06-14 00:00:00+00:00
+114,Emma,Brown,customer114@example.com,+1-555-0114,Female,2003-01-15,Toronto,ON,Canada,10114,Small Business,2023-04-01,2023-04-01 00:00:00+00:00
+115,Mia,Patel,customer115@example.com,+1-555-0115,Female,2000-01-22,Toronto,ON,Canada,10115,Small Business,2024-07-09,2024-07-09 00:00:00+00:00
+116,Lucas,Patel,customer116@example.com,+1-555-0116,Female,1991-10-25,London,ENG,United Kingdom,10116,Premium,2024-05-25,2024-05-25 00:00:00+00:00
+117,Lucas,Garcia,customer117@example.com,+1-555-0117,Female,2003-03-10,Chicago,IL,United States,10117,Premium,2024-03-24,2024-03-24 00:00:00+00:00
+118,Avery,Wilson,customer118@example.com,+1-555-0118,Male,1983-12-06,London,ENG,United Kingdom,10118,Premium,2023-11-15,2023-11-15 00:00:00+00:00
+119,Sofia,Davis,customer119@example.com,+1-555-0119,Non-binary,1982-02-15,New York,NY,United States,10119,Premium,2023-05-01,2023-05-01 00:00:00+00:00
+120,Lucas,Smith,customer120@example.com,+1-555-0120,Male,2000-12-09,Chicago,IL,United States,10120,Small Business,2024-03-01,2024-03-01 00:00:00+00:00
+121,Sofia,Garcia,customer121@example.com,+1-555-0121,Male,1977-07-07,London,ENG,United Kingdom,10121,Premium,2024-09-05,2024-09-05 00:00:00+00:00
+122,Emma,Lee,customer122@example.com,+1-555-0122,Non-binary,1989-09-09,Toronto,ON,Canada,10122,Small Business,2023-01-03,2023-01-03 00:00:00+00:00
+123,Liam,Wilson,customer123@example.com,+1-555-0123,Non-binary,1977-08-18,Toronto,ON,Canada,10123,Small Business,2024-05-10,2024-05-10 00:00:00+00:00
+124,Noah,Lee,customer124@example.com,+1-555-0124,Male,1997-06-28,Toronto,ON,Canada,10124,Premium,2023-07-13,2023-07-13 00:00:00+00:00
+125,Mia,Martinez,customer125@example.com,+1-555-0125,Non-binary,1994-01-11,Dallas,TX,United States,10125,Premium,2024-04-29,2024-04-29 00:00:00+00:00
+126,Liam,Garcia,customer126@example.com,+1-555-0126,Male,1999-01-05,Dallas,TX,United States,10126,Premium,2024-05-29,2024-05-29 00:00:00+00:00
+127,Sofia,Garcia,customer127@example.com,+1-555-0127,Male,2001-08-01,New York,NY,United States,10127,Small Business,2023-05-28,2023-05-28 00:00:00+00:00
+128,Mateo,Brown,customer128@example.com,+1-555-0128,Non-binary,1989-10-23,Chicago,IL,United States,10128,Premium,2024-02-12,2024-02-12 00:00:00+00:00
+129,Avery,Lee,customer129@example.com,+1-555-0129,Female,1992-06-21,London,ENG,United Kingdom,10129,Premium,2024-05-14,2024-05-14 00:00:00+00:00
+130,Mateo,Garcia,customer130@example.com,+1-555-0130,Male,1986-04-24,Dallas,TX,United States,10130,Small Business,2023-04-03,2023-04-03 00:00:00+00:00
+131,Emma,Brown,customer131@example.com,+1-555-0131,Male,1987-01-02,Dallas,TX,United States,10131,Consumer,2023-11-29,2023-11-29 00:00:00+00:00
+132,Sofia,Kim,customer132@example.com,+1-555-0132,Female,1977-04-17,Toronto,ON,Canada,10132,Premium,2024-02-26,2024-02-26 00:00:00+00:00
+133,Ethan,Kim,customer133@example.com,+1-555-0133,Female,1992-10-22,New York,NY,United States,10133,Small Business,2023-09-04,2023-09-04 00:00:00+00:00
+134,Lucas,Johnson,customer134@example.com,+1-555-0134,Non-binary,1984-08-09,Toronto,ON,Canada,10134,Consumer,2024-11-13,2024-11-13 00:00:00+00:00
+135,Emma,Martinez,customer135@example.com,+1-555-0135,Non-binary,1978-02-15,London,ENG,United Kingdom,10135,Premium,2023-12-20,2023-12-20 00:00:00+00:00
+136,Mateo,Smith,customer136@example.com,+1-555-0136,Male,1997-05-07,Chicago,IL,United States,10136,Small Business,2024-01-29,2024-01-29 00:00:00+00:00
+137,Avery,Martinez,customer137@example.com,+1-555-0137,Male,1990-10-10,London,ENG,United Kingdom,10137,Small Business,2024-12-17,2024-12-17 00:00:00+00:00
+138,Noah,Lee,customer138@example.com,+1-555-0138,Male,1971-10-24,New York,NY,United States,10138,Small Business,2024-05-23,2024-05-23 00:00:00+00:00
+139,Sofia,Garcia,customer139@example.com,+1-555-0139,Non-binary,1980-10-09,Dallas,TX,United States,10139,Premium,2024-11-25,2024-11-25 00:00:00+00:00
+140,Sofia,Garcia,customer140@example.com,+1-555-0140,Male,1987-08-02,New York,NY,United States,10140,Small Business,2024-08-16,2024-08-16 00:00:00+00:00
+141,Liam,Wilson,customer141@example.com,+1-555-0141,Non-binary,1994-03-07,Chicago,IL,United States,10141,Premium,2023-05-16,2023-05-16 00:00:00+00:00
+142,Liam,Garcia,customer142@example.com,+1-555-0142,Male,1978-05-27,Chicago,IL,United States,10142,Small Business,2024-05-08,2024-05-08 00:00:00+00:00
+143,Mia,Wilson,customer143@example.com,+1-555-0143,Male,1977-04-28,New York,NY,United States,10143,Premium,2024-11-23,2024-11-23 00:00:00+00:00
+144,Lucas,Brown,customer144@example.com,+1-555-0144,Non-binary,1993-01-09,New York,NY,United States,10144,Consumer,2024-07-03,2024-07-03 00:00:00+00:00
+145,Noah,Davis,customer145@example.com,+1-555-0145,Female,1992-11-12,Chicago,IL,United States,10145,Premium,2023-04-21,2023-04-21 00:00:00+00:00
+146,Mateo,Davis,customer146@example.com,+1-555-0146,Non-binary,2003-06-20,London,ENG,United Kingdom,10146,Premium,2023-08-15,2023-08-15 00:00:00+00:00
+147,Emma,Davis,customer147@example.com,+1-555-0147,Female,1994-02-05,Chicago,IL,United States,10147,Consumer,2023-02-16,2023-02-16 00:00:00+00:00
+148,Liam,Wilson,customer148@example.com,+1-555-0148,Male,1983-09-05,New York,NY,United States,10148,Small Business,2024-02-02,2024-02-02 00:00:00+00:00
+149,Ethan,Martinez,customer149@example.com,+1-555-0149,Male,1977-07-21,London,ENG,United Kingdom,10149,Small Business,2023-04-12,2023-04-12 00:00:00+00:00
+150,Liam,Garcia,customer150@example.com,+1-555-0150,Non-binary,1991-04-15,New York,NY,United States,10150,Consumer,2024-03-31,2024-03-31 00:00:00+00:00
+151,Emma,Smith,customer151@example.com,+1-555-0151,Female,2002-11-12,Chicago,IL,United States,10151,Small Business,2023-03-04,2023-03-04 00:00:00+00:00
+152,Ethan,Patel,customer152@example.com,+1-555-0152,Female,1973-11-07,Toronto,ON,Canada,10152,Premium,2024-10-19,2024-10-19 00:00:00+00:00
+153,Mateo,Wilson,customer153@example.com,+1-555-0153,Female,1983-03-26,Chicago,IL,United States,10153,Consumer,2024-08-01,2024-08-01 00:00:00+00:00
+154,Avery,Johnson,customer154@example.com,+1-555-0154,Female,1981-04-11,London,ENG,United Kingdom,10154,Premium,2023-06-01,2023-06-01 00:00:00+00:00
+155,Avery,Kim,customer155@example.com,+1-555-0155,Female,2002-05-26,Dallas,TX,United States,10155,Consumer,2023-06-28,2023-06-28 00:00:00+00:00
+156,Emma,Patel,customer156@example.com,+1-555-0156,Female,1983-10-11,Chicago,IL,United States,10156,Consumer,2023-01-17,2023-01-17 00:00:00+00:00
+157,Lucas,Brown,customer157@example.com,+1-555-0157,Non-binary,2001-02-24,Toronto,ON,Canada,10157,Small Business,2023-03-07,2023-03-07 00:00:00+00:00
+158,Avery,Wilson,customer158@example.com,+1-555-0158,Male,1974-08-17,London,ENG,United Kingdom,10158,Premium,2023-08-15,2023-08-15 00:00:00+00:00
+159,Mateo,Davis,customer159@example.com,+1-555-0159,Non-binary,1969-01-16,Toronto,ON,Canada,10159,Small Business,2024-02-16,2024-02-16 00:00:00+00:00
+160,Mateo,Kim,customer160@example.com,+1-555-0160,Male,1972-02-11,Toronto,ON,Canada,10160,Consumer,2024-09-14,2024-09-14 00:00:00+00:00
+161,Zoe,Johnson,customer161@example.com,+1-555-0161,Male,2003-12-11,London,ENG,United Kingdom,10161,Premium,2024-01-26,2024-01-26 00:00:00+00:00
+162,Zoe,Smith,customer162@example.com,+1-555-0162,Male,1995-02-26,London,ENG,United Kingdom,10162,Consumer,2024-12-19,2024-12-19 00:00:00+00:00
+163,Mia,Garcia,customer163@example.com,+1-555-0163,Male,1982-07-11,Toronto,ON,Canada,10163,Small Business,2024-04-09,2024-04-09 00:00:00+00:00
+164,Lucas,Garcia,customer164@example.com,+1-555-0164,Female,1988-11-09,Toronto,ON,Canada,10164,Consumer,2024-01-19,2024-01-19 00:00:00+00:00
+165,Zoe,Patel,customer165@example.com,+1-555-0165,Non-binary,1973-07-04,New York,NY,United States,10165,Consumer,2024-01-17,2024-01-17 00:00:00+00:00
+166,Liam,Martinez,customer166@example.com,+1-555-0166,Non-binary,2003-06-22,London,ENG,United Kingdom,10166,Small Business,2023-05-06,2023-05-06 00:00:00+00:00
+167,Ethan,Wilson,customer167@example.com,+1-555-0167,Female,1986-10-10,New York,NY,United States,10167,Consumer,2023-12-27,2023-12-27 00:00:00+00:00
+168,Zoe,Brown,customer168@example.com,+1-555-0168,Female,1998-04-28,Dallas,TX,United States,10168,Small Business,2023-04-21,2023-04-21 00:00:00+00:00
+169,Ethan,Wilson,customer169@example.com,+1-555-0169,Female,1982-07-28,Chicago,IL,United States,10169,Premium,2024-07-28,2024-07-28 00:00:00+00:00
+170,Emma,Brown,customer170@example.com,+1-555-0170,Male,1985-01-06,London,ENG,United Kingdom,10170,Premium,2023-10-07,2023-10-07 00:00:00+00:00
+171,Mateo,Kim,customer171@example.com,+1-555-0171,Non-binary,1979-03-19,New York,NY,United States,10171,Small Business,2024-11-04,2024-11-04 00:00:00+00:00
+172,Mia,Davis,customer172@example.com,+1-555-0172,Male,1973-12-17,New York,NY,United States,10172,Small Business,2023-08-09,2023-08-09 00:00:00+00:00
+173,Ethan,Garcia,customer173@example.com,+1-555-0173,Female,1991-05-24,Dallas,TX,United States,10173,Premium,2023-11-29,2023-11-29 00:00:00+00:00
+174,Emma,Davis,customer174@example.com,+1-555-0174,Non-binary,1978-10-02,Dallas,TX,United States,10174,Consumer,2024-11-21,2024-11-21 00:00:00+00:00
+175,Noah,Wilson,customer175@example.com,+1-555-0175,Female,1999-10-15,Toronto,ON,Canada,10175,Small Business,2024-02-29,2024-02-29 00:00:00+00:00
+176,Ethan,Davis,customer176@example.com,+1-555-0176,Non-binary,1995-02-10,Chicago,IL,United States,10176,Premium,2024-11-25,2024-11-25 00:00:00+00:00
+177,Avery,Smith,customer177@example.com,+1-555-0177,Male,1970-04-13,Chicago,IL,United States,10177,Consumer,2024-09-05,2024-09-05 00:00:00+00:00
+178,Avery,Davis,customer178@example.com,+1-555-0178,Non-binary,1976-05-10,Dallas,TX,United States,10178,Consumer,2023-12-02,2023-12-02 00:00:00+00:00
+179,Noah,Wilson,customer179@example.com,+1-555-0179,Non-binary,1979-03-13,Toronto,ON,Canada,10179,Premium,2024-06-29,2024-06-29 00:00:00+00:00
+180,Avery,Davis,customer180@example.com,+1-555-0180,Female,1972-07-28,Chicago,IL,United States,10180,Small Business,2023-02-13,2023-02-13 00:00:00+00:00
+181,Mia,Johnson,customer181@example.com,+1-555-0181,Female,1995-10-13,Chicago,IL,United States,10181,Premium,2024-12-27,2024-12-27 00:00:00+00:00
+182,Liam,Garcia,customer182@example.com,+1-555-0182,Male,1969-06-06,Toronto,ON,Canada,10182,Small Business,2024-09-24,2024-09-24 00:00:00+00:00
+183,Mateo,Martinez,customer183@example.com,+1-555-0183,Male,1983-07-19,New York,NY,United States,10183,Premium,2024-02-15,2024-02-15 00:00:00+00:00
+184,Zoe,Garcia,customer184@example.com,+1-555-0184,Non-binary,1982-06-25,Chicago,IL,United States,10184,Consumer,2023-06-22,2023-06-22 00:00:00+00:00
+185,Noah,Garcia,customer185@example.com,+1-555-0185,Female,1980-06-12,London,ENG,United Kingdom,10185,Consumer,2024-10-22,2024-10-22 00:00:00+00:00
+186,Mateo,Kim,customer186@example.com,+1-555-0186,Non-binary,1980-03-20,Chicago,IL,United States,10186,Premium,2023-06-06,2023-06-06 00:00:00+00:00
+187,Ethan,Lee,customer187@example.com,+1-555-0187,Male,1997-10-25,Toronto,ON,Canada,10187,Small Business,2024-08-16,2024-08-16 00:00:00+00:00
+188,Emma,Johnson,customer188@example.com,+1-555-0188,Non-binary,1977-08-03,Chicago,IL,United States,10188,Small Business,2024-04-25,2024-04-25 00:00:00+00:00
+189,Lucas,Patel,customer189@example.com,+1-555-0189,Female,1990-09-03,New York,NY,United States,10189,Small Business,2023-11-14,2023-11-14 00:00:00+00:00
+190,Ethan,Wilson,customer190@example.com,+1-555-0190,Male,1986-02-21,Chicago,IL,United States,10190,Premium,2023-04-03,2023-04-03 00:00:00+00:00
+191,Noah,Brown,customer191@example.com,+1-555-0191,Non-binary,2003-12-02,Toronto,ON,Canada,10191,Premium,2024-04-05,2024-04-05 00:00:00+00:00
+192,Liam,Garcia,customer192@example.com,+1-555-0192,Non-binary,2000-03-02,Toronto,ON,Canada,10192,Consumer,2024-04-06,2024-04-06 00:00:00+00:00
+193,Zoe,Wilson,customer193@example.com,+1-555-0193,Non-binary,1970-04-23,Dallas,TX,United States,10193,Small Business,2024-03-24,2024-03-24 00:00:00+00:00
+194,Liam,Lee,customer194@example.com,+1-555-0194,Female,1991-06-10,Dallas,TX,United States,10194,Small Business,2024-02-01,2024-02-01 00:00:00+00:00
+195,Mia,Johnson,customer195@example.com,+1-555-0195,Male,1972-06-04,Chicago,IL,United States,10195,Premium,2024-07-25,2024-07-25 00:00:00+00:00
+196,Sofia,Brown,customer196@example.com,+1-555-0196,Male,1977-06-03,London,ENG,United Kingdom,10196,Premium,2024-08-19,2024-08-19 00:00:00+00:00
+197,Zoe,Martinez,customer197@example.com,+1-555-0197,Non-binary,1976-10-23,Toronto,ON,Canada,10197,Small Business,2023-03-28,2023-03-28 00:00:00+00:00
+198,Mateo,Martinez,customer198@example.com,+1-555-0198,Non-binary,1976-11-23,Chicago,IL,United States,10198,Premium,2024-12-02,2024-12-02 00:00:00+00:00
+199,Liam,Davis,customer199@example.com,+1-555-0199,Female,1969-06-10,Chicago,IL,United States,10199,Consumer,2023-07-04,2023-07-04 00:00:00+00:00
+200,Zoe,Wilson,customer200@example.com,+1-555-0200,Non-binary,1976-03-03,Dallas,TX,United States,10200,Consumer,2023-10-30,2023-10-30 00:00:00+00:00
+201,Ethan,Martinez,customer201@example.com,+1-555-0201,Female,1970-11-11,London,ENG,United Kingdom,10201,Consumer,2024-09-24,2024-09-24 00:00:00+00:00
+202,Lucas,Patel,customer202@example.com,+1-555-0202,Male,1979-12-25,Dallas,TX,United States,10202,Consumer,2024-10-01,2024-10-01 00:00:00+00:00
+203,Lucas,Smith,customer203@example.com,+1-555-0203,Non-binary,1983-08-20,Chicago,IL,United States,10203,Premium,2023-10-19,2023-10-19 00:00:00+00:00
+204,Ethan,Davis,customer204@example.com,+1-555-0204,Male,1987-08-27,Dallas,TX,United States,10204,Small Business,2023-07-18,2023-07-18 00:00:00+00:00
+205,Noah,Lee,customer205@example.com,+1-555-0205,Female,1992-09-17,Chicago,IL,United States,10205,Consumer,2024-03-04,2024-03-04 00:00:00+00:00
+206,Mateo,Wilson,customer206@example.com,+1-555-0206,Female,1971-11-16,Chicago,IL,United States,10206,Premium,2024-01-16,2024-01-16 00:00:00+00:00
+207,Sofia,Martinez,customer207@example.com,+1-555-0207,Female,1973-03-09,Chicago,IL,United States,10207,Premium,2024-04-05,2024-04-05 00:00:00+00:00
+208,Mia,Wilson,customer208@example.com,+1-555-0208,Male,1996-06-01,Dallas,TX,United States,10208,Consumer,2024-02-29,2024-02-29 00:00:00+00:00
+209,Liam,Garcia,customer209@example.com,+1-555-0209,Non-binary,1992-02-12,Dallas,TX,United States,10209,Consumer,2023-08-18,2023-08-18 00:00:00+00:00
+210,Sofia,Davis,customer210@example.com,+1-555-0210,Male,1977-03-02,Chicago,IL,United States,10210,Small Business,2023-10-21,2023-10-21 00:00:00+00:00
+211,Sofia,Wilson,customer211@example.com,+1-555-0211,Non-binary,1968-02-01,London,ENG,United Kingdom,10211,Consumer,2023-09-20,2023-09-20 00:00:00+00:00
+212,Emma,Garcia,customer212@example.com,+1-555-0212,Female,2001-07-04,London,ENG,United Kingdom,10212,Consumer,2023-10-23,2023-10-23 00:00:00+00:00
+213,Mateo,Garcia,customer213@example.com,+1-555-0213,Male,1994-11-26,Dallas,TX,United States,10213,Small Business,2024-09-29,2024-09-29 00:00:00+00:00
+214,Noah,Kim,customer214@example.com,+1-555-0214,Male,2002-01-21,London,ENG,United Kingdom,10214,Premium,2024-06-11,2024-06-11 00:00:00+00:00
+215,Mia,Kim,customer215@example.com,+1-555-0215,Non-binary,1968-10-12,Toronto,ON,Canada,10215,Premium,2023-09-04,2023-09-04 00:00:00+00:00
+216,Zoe,Wilson,customer216@example.com,+1-555-0216,Non-binary,2001-06-03,New York,NY,United States,10216,Premium,2024-06-22,2024-06-22 00:00:00+00:00
+217,Liam,Johnson,customer217@example.com,+1-555-0217,Non-binary,1992-08-02,New York,NY,United States,10217,Small Business,2024-10-12,2024-10-12 00:00:00+00:00
+218,Mateo,Lee,customer218@example.com,+1-555-0218,Non-binary,1990-02-12,New York,NY,United States,10218,Premium,2023-09-04,2023-09-04 00:00:00+00:00
+219,Sofia,Davis,customer219@example.com,+1-555-0219,Non-binary,1976-01-12,Chicago,IL,United States,10219,Small Business,2024-07-13,2024-07-13 00:00:00+00:00
+220,Emma,Smith,customer220@example.com,+1-555-0220,Female,1979-03-03,Toronto,ON,Canada,10220,Consumer,2024-04-13,2024-04-13 00:00:00+00:00
+221,Zoe,Davis,customer221@example.com,+1-555-0221,Male,1970-06-10,Dallas,TX,United States,10221,Small Business,2024-06-11,2024-06-11 00:00:00+00:00
+222,Liam,Johnson,customer222@example.com,+1-555-0222,Female,1980-05-12,New York,NY,United States,10222,Premium,2023-02-18,2023-02-18 00:00:00+00:00
+223,Liam,Kim,customer223@example.com,+1-555-0223,Male,1995-07-24,Chicago,IL,United States,10223,Small Business,2024-03-26,2024-03-26 00:00:00+00:00
+224,Mia,Garcia,customer224@example.com,+1-555-0224,Male,1991-09-09,Toronto,ON,Canada,10224,Premium,2023-03-26,2023-03-26 00:00:00+00:00
+225,Mateo,Brown,customer225@example.com,+1-555-0225,Non-binary,1979-09-10,London,ENG,United Kingdom,10225,Consumer,2023-11-25,2023-11-25 00:00:00+00:00
+226,Lucas,Brown,customer226@example.com,+1-555-0226,Male,1987-08-20,Chicago,IL,United States,10226,Consumer,2024-03-12,2024-03-12 00:00:00+00:00
+227,Avery,Garcia,customer227@example.com,+1-555-0227,Non-binary,1990-10-14,New York,NY,United States,10227,Premium,2023-10-09,2023-10-09 00:00:00+00:00
+228,Avery,Kim,customer228@example.com,+1-555-0228,Non-binary,1991-09-26,Toronto,ON,Canada,10228,Consumer,2024-11-26,2024-11-26 00:00:00+00:00
+229,Liam,Brown,customer229@example.com,+1-555-0229,Male,1970-03-03,Toronto,ON,Canada,10229,Premium,2023-08-30,2023-08-30 00:00:00+00:00
+230,Liam,Brown,customer230@example.com,+1-555-0230,Male,1970-10-05,London,ENG,United Kingdom,10230,Small Business,2024-11-26,2024-11-26 00:00:00+00:00
+231,Emma,Smith,customer231@example.com,+1-555-0231,Female,1976-09-12,New York,NY,United States,10231,Small Business,2024-02-12,2024-02-12 00:00:00+00:00
+232,Mateo,Johnson,customer232@example.com,+1-555-0232,Male,1979-08-17,New York,NY,United States,10232,Premium,2024-02-01,2024-02-01 00:00:00+00:00
+233,Noah,Garcia,customer233@example.com,+1-555-0233,Female,1981-10-10,Toronto,ON,Canada,10233,Small Business,2024-12-11,2024-12-11 00:00:00+00:00
+234,Liam,Brown,customer234@example.com,+1-555-0234,Non-binary,1996-03-23,New York,NY,United States,10234,Consumer,2024-03-31,2024-03-31 00:00:00+00:00
+235,Sofia,Brown,customer235@example.com,+1-555-0235,Non-binary,2003-09-10,New York,NY,United States,10235,Consumer,2023-11-04,2023-11-04 00:00:00+00:00
+236,Lucas,Patel,customer236@example.com,+1-555-0236,Male,1975-04-26,Dallas,TX,United States,10236,Consumer,2023-05-23,2023-05-23 00:00:00+00:00
+237,Ethan,Garcia,customer237@example.com,+1-555-0237,Female,1991-08-26,London,ENG,United Kingdom,10237,Consumer,2024-07-18,2024-07-18 00:00:00+00:00
+238,Mia,Martinez,customer238@example.com,+1-555-0238,Non-binary,1993-12-24,Chicago,IL,United States,10238,Premium,2024-05-05,2024-05-05 00:00:00+00:00
+239,Lucas,Wilson,customer239@example.com,+1-555-0239,Male,1976-06-21,New York,NY,United States,10239,Small Business,2023-03-17,2023-03-17 00:00:00+00:00
+240,Mia,Wilson,customer240@example.com,+1-555-0240,Female,2003-11-19,Dallas,TX,United States,10240,Consumer,2023-07-06,2023-07-06 00:00:00+00:00
+241,Liam,Smith,customer241@example.com,+1-555-0241,Male,2001-03-10,New York,NY,United States,10241,Consumer,2023-06-18,2023-06-18 00:00:00+00:00
+242,Zoe,Johnson,customer242@example.com,+1-555-0242,Female,1986-02-09,London,ENG,United Kingdom,10242,Premium,2023-07-21,2023-07-21 00:00:00+00:00
+243,Ethan,Lee,customer243@example.com,+1-555-0243,Female,2002-02-17,Chicago,IL,United States,10243,Consumer,2024-10-18,2024-10-18 00:00:00+00:00
+244,Avery,Lee,customer244@example.com,+1-555-0244,Male,1989-10-02,Dallas,TX,United States,10244,Consumer,2023-01-30,2023-01-30 00:00:00+00:00
+245,Zoe,Johnson,customer245@example.com,+1-555-0245,Non-binary,1994-10-21,Dallas,TX,United States,10245,Small Business,2023-02-01,2023-02-01 00:00:00+00:00
+246,Emma,Davis,customer246@example.com,+1-555-0246,Female,1998-04-26,Chicago,IL,United States,10246,Small Business,2024-12-02,2024-12-02 00:00:00+00:00
+247,Noah,Brown,customer247@example.com,+1-555-0247,Non-binary,1978-08-14,New York,NY,United States,10247,Small Business,2024-05-10,2024-05-10 00:00:00+00:00
+248,Sofia,Brown,customer248@example.com,+1-555-0248,Non-binary,1988-12-11,Dallas,TX,United States,10248,Small Business,2023-12-20,2023-12-20 00:00:00+00:00
+249,Emma,Davis,customer249@example.com,+1-555-0249,Female,1974-06-08,London,ENG,United Kingdom,10249,Consumer,2024-04-22,2024-04-22 00:00:00+00:00
+250,Mia,Smith,customer250@example.com,+1-555-0250,Female,1974-01-10,Dallas,TX,United States,10250,Premium,2024-01-29,2024-01-29 00:00:00+00:00
+251,Zoe,Davis,customer251@example.com,+1-555-0251,Male,1988-04-25,Chicago,IL,United States,10251,Small Business,2023-06-13,2023-06-13 00:00:00+00:00
+252,Lucas,Smith,customer252@example.com,+1-555-0252,Female,1999-01-03,Chicago,IL,United States,10252,Premium,2024-02-07,2024-02-07 00:00:00+00:00
+253,Ethan,Davis,customer253@example.com,+1-555-0253,Male,1990-01-02,London,ENG,United Kingdom,10253,Small Business,2023-10-16,2023-10-16 00:00:00+00:00
+254,Liam,Martinez,customer254@example.com,+1-555-0254,Male,1968-02-14,London,ENG,United Kingdom,10254,Small Business,2023-05-18,2023-05-18 00:00:00+00:00
+255,Liam,Wilson,customer255@example.com,+1-555-0255,Male,1993-01-19,New York,NY,United States,10255,Consumer,2024-07-29,2024-07-29 00:00:00+00:00
+256,Ethan,Lee,customer256@example.com,+1-555-0256,Female,1992-09-15,New York,NY,United States,10256,Small Business,2024-07-17,2024-07-17 00:00:00+00:00
+257,Liam,Kim,customer257@example.com,+1-555-0257,Female,1974-07-12,Dallas,TX,United States,10257,Premium,2023-12-14,2023-12-14 00:00:00+00:00
+258,Avery,Kim,customer258@example.com,+1-555-0258,Non-binary,2000-07-17,London,ENG,United Kingdom,10258,Consumer,2023-02-11,2023-02-11 00:00:00+00:00
+259,Zoe,Kim,customer259@example.com,+1-555-0259,Male,1998-09-15,Chicago,IL,United States,10259,Premium,2023-06-02,2023-06-02 00:00:00+00:00
+260,Emma,Lee,customer260@example.com,+1-555-0260,Male,1988-03-13,London,ENG,United Kingdom,10260,Premium,2024-09-23,2024-09-23 00:00:00+00:00
+261,Emma,Davis,customer261@example.com,+1-555-0261,Female,2000-09-16,London,ENG,United Kingdom,10261,Premium,2024-12-26,2024-12-26 00:00:00+00:00
+262,Emma,Patel,customer262@example.com,+1-555-0262,Non-binary,1989-11-04,Chicago,IL,United States,10262,Premium,2024-03-02,2024-03-02 00:00:00+00:00
+263,Noah,Patel,customer263@example.com,+1-555-0263,Non-binary,1984-11-26,Toronto,ON,Canada,10263,Premium,2024-08-15,2024-08-15 00:00:00+00:00
+264,Sofia,Smith,customer264@example.com,+1-555-0264,Female,1978-09-21,Toronto,ON,Canada,10264,Small Business,2024-09-26,2024-09-26 00:00:00+00:00
+265,Mia,Kim,customer265@example.com,+1-555-0265,Male,1975-04-01,London,ENG,United Kingdom,10265,Small Business,2024-03-27,2024-03-27 00:00:00+00:00
+266,Avery,Kim,customer266@example.com,+1-555-0266,Non-binary,1994-09-25,Dallas,TX,United States,10266,Small Business,2024-09-18,2024-09-18 00:00:00+00:00
+267,Mia,Brown,customer267@example.com,+1-555-0267,Female,2003-06-22,Dallas,TX,United States,10267,Premium,2024-05-04,2024-05-04 00:00:00+00:00
+268,Emma,Lee,customer268@example.com,+1-555-0268,Male,2002-06-18,Toronto,ON,Canada,10268,Premium,2023-12-29,2023-12-29 00:00:00+00:00
+269,Emma,Johnson,customer269@example.com,+1-555-0269,Non-binary,1983-05-18,Dallas,TX,United States,10269,Consumer,2023-11-02,2023-11-02 00:00:00+00:00
+270,Emma,Johnson,customer270@example.com,+1-555-0270,Female,1999-06-16,Dallas,TX,United States,10270,Premium,2023-12-24,2023-12-24 00:00:00+00:00
+271,Emma,Patel,customer271@example.com,+1-555-0271,Male,2002-07-13,London,ENG,United Kingdom,10271,Consumer,2023-12-20,2023-12-20 00:00:00+00:00
+272,Lucas,Smith,customer272@example.com,+1-555-0272,Female,1990-08-21,New York,NY,United States,10272,Premium,2023-09-20,2023-09-20 00:00:00+00:00
+273,Mateo,Lee,customer273@example.com,+1-555-0273,Non-binary,1985-09-23,London,ENG,United Kingdom,10273,Consumer,2023-10-06,2023-10-06 00:00:00+00:00
+274,Noah,Smith,customer274@example.com,+1-555-0274,Female,1983-04-02,London,ENG,United Kingdom,10274,Premium,2024-11-16,2024-11-16 00:00:00+00:00
+275,Sofia,Patel,customer275@example.com,+1-555-0275,Non-binary,1994-06-23,New York,NY,United States,10275,Consumer,2024-04-28,2024-04-28 00:00:00+00:00
+276,Noah,Johnson,customer276@example.com,+1-555-0276,Male,1994-11-16,Dallas,TX,United States,10276,Premium,2024-05-03,2024-05-03 00:00:00+00:00
+277,Zoe,Patel,customer277@example.com,+1-555-0277,Female,1971-02-21,Chicago,IL,United States,10277,Consumer,2024-08-10,2024-08-10 00:00:00+00:00
+278,Sofia,Johnson,customer278@example.com,+1-555-0278,Female,1979-01-27,Toronto,ON,Canada,10278,Small Business,2024-02-11,2024-02-11 00:00:00+00:00
+279,Emma,Davis,customer279@example.com,+1-555-0279,Non-binary,1987-10-20,New York,NY,United States,10279,Small Business,2023-04-20,2023-04-20 00:00:00+00:00
+280,Emma,Smith,customer280@example.com,+1-555-0280,Female,2001-08-05,London,ENG,United Kingdom,10280,Small Business,2024-05-31,2024-05-31 00:00:00+00:00
+281,Sofia,Patel,customer281@example.com,+1-555-0281,Non-binary,1978-12-15,Chicago,IL,United States,10281,Small Business,2024-10-25,2024-10-25 00:00:00+00:00
+282,Ethan,Martinez,customer282@example.com,+1-555-0282,Male,1986-10-22,Chicago,IL,United States,10282,Consumer,2023-07-17,2023-07-17 00:00:00+00:00
+283,Sofia,Kim,customer283@example.com,+1-555-0283,Male,1988-02-13,London,ENG,United Kingdom,10283,Consumer,2024-11-16,2024-11-16 00:00:00+00:00
+284,Lucas,Johnson,customer284@example.com,+1-555-0284,Male,1983-01-09,Chicago,IL,United States,10284,Consumer,2024-01-28,2024-01-28 00:00:00+00:00
+285,Noah,Patel,customer285@example.com,+1-555-0285,Non-binary,1968-05-21,Chicago,IL,United States,10285,Premium,2024-01-04,2024-01-04 00:00:00+00:00
+286,Zoe,Johnson,customer286@example.com,+1-555-0286,Non-binary,1997-05-06,New York,NY,United States,10286,Premium,2024-02-20,2024-02-20 00:00:00+00:00
+287,Sofia,Davis,customer287@example.com,+1-555-0287,Female,1986-06-20,New York,NY,United States,10287,Consumer,2023-08-15,2023-08-15 00:00:00+00:00
+288,Zoe,Smith,customer288@example.com,+1-555-0288,Female,1991-07-23,Toronto,ON,Canada,10288,Small Business,2024-07-16,2024-07-16 00:00:00+00:00
+289,Liam,Garcia,customer289@example.com,+1-555-0289,Non-binary,1973-09-15,London,ENG,United Kingdom,10289,Premium,2024-06-24,2024-06-24 00:00:00+00:00
+290,Zoe,Kim,customer290@example.com,+1-555-0290,Female,1971-09-17,New York,NY,United States,10290,Premium,2023-07-27,2023-07-27 00:00:00+00:00
+291,Ethan,Davis,customer291@example.com,+1-555-0291,Female,2001-08-04,Chicago,IL,United States,10291,Consumer,2024-11-27,2024-11-27 00:00:00+00:00
+292,Mia,Davis,customer292@example.com,+1-555-0292,Non-binary,1996-01-15,London,ENG,United Kingdom,10292,Premium,2023-05-16,2023-05-16 00:00:00+00:00
+293,Avery,Martinez,customer293@example.com,+1-555-0293,Male,2003-08-22,New York,NY,United States,10293,Premium,2023-11-12,2023-11-12 00:00:00+00:00
+294,Liam,Garcia,customer294@example.com,+1-555-0294,Non-binary,1981-10-03,New York,NY,United States,10294,Small Business,2023-02-16,2023-02-16 00:00:00+00:00
+295,Sofia,Kim,customer295@example.com,+1-555-0295,Non-binary,1972-08-02,New York,NY,United States,10295,Small Business,2023-10-21,2023-10-21 00:00:00+00:00
+296,Mateo,Wilson,customer296@example.com,+1-555-0296,Female,1991-07-15,Toronto,ON,Canada,10296,Small Business,2024-01-22,2024-01-22 00:00:00+00:00
+297,Sofia,Smith,customer297@example.com,+1-555-0297,Female,1975-03-18,Chicago,IL,United States,10297,Premium,2024-02-07,2024-02-07 00:00:00+00:00
+298,Zoe,Martinez,customer298@example.com,+1-555-0298,Female,1987-08-22,New York,NY,United States,10298,Small Business,2024-07-11,2024-07-11 00:00:00+00:00
+299,Mateo,Patel,customer299@example.com,+1-555-0299,Non-binary,1997-06-05,Dallas,TX,United States,10299,Consumer,2023-10-10,2023-10-10 00:00:00+00:00
+300,Ethan,Patel,customer300@example.com,+1-555-0300,Male,1969-04-07,Toronto,ON,Canada,10300,Consumer,2023-03-10,2023-03-10 00:00:00+00:00
+301,Lucas,Smith,customer301@example.com,+1-555-0301,Non-binary,1971-04-24,London,ENG,United Kingdom,10301,Small Business,2023-02-15,2023-02-15 00:00:00+00:00
+302,Ethan,Brown,customer302@example.com,+1-555-0302,Non-binary,1971-03-17,Dallas,TX,United States,10302,Consumer,2023-10-24,2023-10-24 00:00:00+00:00
+303,Zoe,Smith,customer303@example.com,+1-555-0303,Male,1988-04-10,London,ENG,United Kingdom,10303,Premium,2023-05-27,2023-05-27 00:00:00+00:00
+304,Sofia,Martinez,customer304@example.com,+1-555-0304,Non-binary,1985-01-18,Chicago,IL,United States,10304,Premium,2024-08-28,2024-08-28 00:00:00+00:00
+305,Zoe,Brown,customer305@example.com,+1-555-0305,Non-binary,1971-06-21,Toronto,ON,Canada,10305,Small Business,2024-11-18,2024-11-18 00:00:00+00:00
+306,Zoe,Davis,customer306@example.com,+1-555-0306,Female,1994-03-10,Toronto,ON,Canada,10306,Consumer,2024-01-21,2024-01-21 00:00:00+00:00
+307,Zoe,Martinez,customer307@example.com,+1-555-0307,Male,1987-12-05,Dallas,TX,United States,10307,Consumer,2024-04-19,2024-04-19 00:00:00+00:00
+308,Noah,Brown,customer308@example.com,+1-555-0308,Non-binary,2001-03-13,London,ENG,United Kingdom,10308,Small Business,2023-09-06,2023-09-06 00:00:00+00:00
+309,Noah,Patel,customer309@example.com,+1-555-0309,Male,1996-06-03,New York,NY,United States,10309,Premium,2024-07-02,2024-07-02 00:00:00+00:00
+310,Zoe,Smith,customer310@example.com,+1-555-0310,Male,1970-02-07,Toronto,ON,Canada,10310,Premium,2024-08-24,2024-08-24 00:00:00+00:00
+311,Mateo,Davis,customer311@example.com,+1-555-0311,Female,1989-05-01,Dallas,TX,United States,10311,Consumer,2023-08-05,2023-08-05 00:00:00+00:00
+312,Emma,Martinez,customer312@example.com,+1-555-0312,Male,1981-07-08,London,ENG,United Kingdom,10312,Small Business,2024-07-19,2024-07-19 00:00:00+00:00
+313,Lucas,Davis,customer313@example.com,+1-555-0313,Female,1990-05-09,London,ENG,United Kingdom,10313,Premium,2024-01-04,2024-01-04 00:00:00+00:00
+314,Avery,Lee,customer314@example.com,+1-555-0314,Female,1988-04-12,Toronto,ON,Canada,10314,Small Business,2023-11-17,2023-11-17 00:00:00+00:00
+315,Mia,Johnson,customer315@example.com,+1-555-0315,Female,1969-05-18,Dallas,TX,United States,10315,Premium,2024-08-21,2024-08-21 00:00:00+00:00
+316,Lucas,Wilson,customer316@example.com,+1-555-0316,Non-binary,1989-04-13,Dallas,TX,United States,10316,Consumer,2024-08-06,2024-08-06 00:00:00+00:00
+317,Lucas,Davis,customer317@example.com,+1-555-0317,Female,1984-08-24,Chicago,IL,United States,10317,Premium,2024-10-19,2024-10-19 00:00:00+00:00
+318,Sofia,Wilson,customer318@example.com,+1-555-0318,Non-binary,1978-03-24,Chicago,IL,United States,10318,Small Business,2024-07-13,2024-07-13 00:00:00+00:00
+319,Avery,Patel,customer319@example.com,+1-555-0319,Male,2001-01-27,New York,NY,United States,10319,Premium,2023-03-18,2023-03-18 00:00:00+00:00
+320,Noah,Wilson,customer320@example.com,+1-555-0320,Male,1982-02-23,Dallas,TX,United States,10320,Consumer,2023-06-04,2023-06-04 00:00:00+00:00
+321,Lucas,Davis,customer321@example.com,+1-555-0321,Female,1971-10-21,Chicago,IL,United States,10321,Premium,2024-11-13,2024-11-13 00:00:00+00:00
+322,Zoe,Johnson,customer322@example.com,+1-555-0322,Non-binary,2002-09-14,New York,NY,United States,10322,Consumer,2023-01-13,2023-01-13 00:00:00+00:00
+323,Mia,Kim,customer323@example.com,+1-555-0323,Female,1969-09-27,Chicago,IL,United States,10323,Premium,2024-12-15,2024-12-15 00:00:00+00:00
+324,Zoe,Johnson,customer324@example.com,+1-555-0324,Male,2001-03-08,New York,NY,United States,10324,Premium,2023-07-16,2023-07-16 00:00:00+00:00
+325,Ethan,Smith,customer325@example.com,+1-555-0325,Non-binary,1993-02-12,Chicago,IL,United States,10325,Small Business,2024-02-20,2024-02-20 00:00:00+00:00
+326,Avery,Garcia,customer326@example.com,+1-555-0326,Male,1987-11-27,Dallas,TX,United States,10326,Premium,2023-03-24,2023-03-24 00:00:00+00:00
+327,Avery,Kim,customer327@example.com,+1-555-0327,Female,1992-09-16,Toronto,ON,Canada,10327,Premium,2023-02-27,2023-02-27 00:00:00+00:00
+328,Mateo,Wilson,customer328@example.com,+1-555-0328,Female,1995-11-26,Toronto,ON,Canada,10328,Premium,2023-12-06,2023-12-06 00:00:00+00:00
+329,Avery,Garcia,customer329@example.com,+1-555-0329,Non-binary,1981-12-19,Dallas,TX,United States,10329,Small Business,2024-05-01,2024-05-01 00:00:00+00:00
+330,Liam,Patel,customer330@example.com,+1-555-0330,Female,2002-10-22,Chicago,IL,United States,10330,Consumer,2023-02-03,2023-02-03 00:00:00+00:00
+331,Emma,Kim,customer331@example.com,+1-555-0331,Non-binary,1977-12-27,London,ENG,United Kingdom,10331,Consumer,2024-02-12,2024-02-12 00:00:00+00:00
+332,Sofia,Garcia,customer332@example.com,+1-555-0332,Non-binary,1992-11-18,Dallas,TX,United States,10332,Small Business,2023-12-06,2023-12-06 00:00:00+00:00
+333,Liam,Lee,customer333@example.com,+1-555-0333,Non-binary,1971-02-14,Chicago,IL,United States,10333,Consumer,2023-08-26,2023-08-26 00:00:00+00:00
+334,Lucas,Davis,customer334@example.com,+1-555-0334,Female,1993-06-01,London,ENG,United Kingdom,10334,Small Business,2024-10-11,2024-10-11 00:00:00+00:00
+335,Ethan,Martinez,customer335@example.com,+1-555-0335,Female,2003-07-14,Chicago,IL,United States,10335,Premium,2023-07-10,2023-07-10 00:00:00+00:00
+336,Emma,Kim,customer336@example.com,+1-555-0336,Male,1986-04-23,London,ENG,United Kingdom,10336,Consumer,2023-03-17,2023-03-17 00:00:00+00:00
+337,Avery,Johnson,customer337@example.com,+1-555-0337,Male,1992-06-12,Dallas,TX,United States,10337,Consumer,2023-04-20,2023-04-20 00:00:00+00:00
+338,Mia,Davis,customer338@example.com,+1-555-0338,Non-binary,1985-02-05,Chicago,IL,United States,10338,Consumer,2023-03-31,2023-03-31 00:00:00+00:00
+339,Liam,Wilson,customer339@example.com,+1-555-0339,Female,2000-07-04,London,ENG,United Kingdom,10339,Consumer,2023-01-27,2023-01-27 00:00:00+00:00
+340,Mia,Garcia,customer340@example.com,+1-555-0340,Non-binary,1988-07-01,London,ENG,United Kingdom,10340,Small Business,2023-10-26,2023-10-26 00:00:00+00:00
+341,Mia,Kim,customer341@example.com,+1-555-0341,Female,1983-10-17,London,ENG,United Kingdom,10341,Premium,2023-06-23,2023-06-23 00:00:00+00:00
+342,Sofia,Martinez,customer342@example.com,+1-555-0342,Male,1987-05-16,Chicago,IL,United States,10342,Consumer,2023-05-30,2023-05-30 00:00:00+00:00
+343,Emma,Smith,customer343@example.com,+1-555-0343,Non-binary,1987-08-26,Toronto,ON,Canada,10343,Small Business,2023-03-20,2023-03-20 00:00:00+00:00
+344,Avery,Martinez,customer344@example.com,+1-555-0344,Male,1980-08-04,Toronto,ON,Canada,10344,Small Business,2023-05-19,2023-05-19 00:00:00+00:00
+345,Ethan,Kim,customer345@example.com,+1-555-0345,Male,1992-06-15,London,ENG,United Kingdom,10345,Small Business,2023-12-09,2023-12-09 00:00:00+00:00
+346,Liam,Johnson,customer346@example.com,+1-555-0346,Non-binary,1980-08-11,Chicago,IL,United States,10346,Small Business,2023-07-01,2023-07-01 00:00:00+00:00
+347,Liam,Garcia,customer347@example.com,+1-555-0347,Non-binary,1983-06-13,Toronto,ON,Canada,10347,Small Business,2023-10-15,2023-10-15 00:00:00+00:00
+348,Lucas,Smith,customer348@example.com,+1-555-0348,Male,2002-03-22,Dallas,TX,United States,10348,Consumer,2024-07-17,2024-07-17 00:00:00+00:00
+349,Emma,Smith,customer349@example.com,+1-555-0349,Male,1972-07-22,Chicago,IL,United States,10349,Consumer,2024-05-26,2024-05-26 00:00:00+00:00
+350,Lucas,Lee,customer350@example.com,+1-555-0350,Male,1995-07-03,Dallas,TX,United States,10350,Premium,2024-04-04,2024-04-04 00:00:00+00:00
+351,Liam,Wilson,customer351@example.com,+1-555-0351,Non-binary,2000-12-14,London,ENG,United Kingdom,10351,Consumer,2024-07-10,2024-07-10 00:00:00+00:00
+352,Sofia,Lee,customer352@example.com,+1-555-0352,Female,1974-04-22,New York,NY,United States,10352,Small Business,2024-11-11,2024-11-11 00:00:00+00:00
+353,Avery,Garcia,customer353@example.com,+1-555-0353,Male,1993-06-26,London,ENG,United Kingdom,10353,Consumer,2024-03-16,2024-03-16 00:00:00+00:00
+354,Ethan,Smith,customer354@example.com,+1-555-0354,Male,2000-12-17,Dallas,TX,United States,10354,Premium,2024-07-25,2024-07-25 00:00:00+00:00
+355,Zoe,Kim,customer355@example.com,+1-555-0355,Male,1993-08-25,Chicago,IL,United States,10355,Premium,2024-11-26,2024-11-26 00:00:00+00:00
+356,Mateo,Kim,customer356@example.com,+1-555-0356,Male,1998-02-10,New York,NY,United States,10356,Consumer,2024-03-01,2024-03-01 00:00:00+00:00
+357,Lucas,Brown,customer357@example.com,+1-555-0357,Male,1989-08-26,Chicago,IL,United States,10357,Premium,2023-07-31,2023-07-31 00:00:00+00:00
+358,Mateo,Johnson,customer358@example.com,+1-555-0358,Female,1996-12-23,New York,NY,United States,10358,Small Business,2024-04-08,2024-04-08 00:00:00+00:00
+359,Sofia,Smith,customer359@example.com,+1-555-0359,Non-binary,1969-06-21,New York,NY,United States,10359,Premium,2023-04-22,2023-04-22 00:00:00+00:00
+360,Lucas,Smith,customer360@example.com,+1-555-0360,Male,2003-03-11,Dallas,TX,United States,10360,Small Business,2024-07-27,2024-07-27 00:00:00+00:00
+361,Avery,Lee,customer361@example.com,+1-555-0361,Female,1979-11-22,Dallas,TX,United States,10361,Small Business,2024-03-18,2024-03-18 00:00:00+00:00
+362,Noah,Johnson,customer362@example.com,+1-555-0362,Non-binary,1995-07-01,Toronto,ON,Canada,10362,Consumer,2024-12-22,2024-12-22 00:00:00+00:00
+363,Noah,Davis,customer363@example.com,+1-555-0363,Female,1974-09-06,New York,NY,United States,10363,Small Business,2024-01-10,2024-01-10 00:00:00+00:00
+364,Mia,Lee,customer364@example.com,+1-555-0364,Male,1999-09-21,Chicago,IL,United States,10364,Premium,2023-11-17,2023-11-17 00:00:00+00:00
+365,Sofia,Johnson,customer365@example.com,+1-555-0365,Non-binary,1975-06-12,London,ENG,United Kingdom,10365,Premium,2024-04-13,2024-04-13 00:00:00+00:00
+366,Noah,Johnson,customer366@example.com,+1-555-0366,Female,1973-11-05,London,ENG,United Kingdom,10366,Consumer,2023-11-17,2023-11-17 00:00:00+00:00
+367,Mia,Lee,customer367@example.com,+1-555-0367,Female,1991-12-05,Dallas,TX,United States,10367,Small Business,2024-06-07,2024-06-07 00:00:00+00:00
+368,Zoe,Kim,customer368@example.com,+1-555-0368,Non-binary,1992-07-06,London,ENG,United Kingdom,10368,Premium,2024-05-13,2024-05-13 00:00:00+00:00
+369,Lucas,Lee,customer369@example.com,+1-555-0369,Female,1999-05-05,Dallas,TX,United States,10369,Small Business,2023-07-11,2023-07-11 00:00:00+00:00
+370,Zoe,Wilson,customer370@example.com,+1-555-0370,Non-binary,1968-08-05,Chicago,IL,United States,10370,Small Business,2023-07-19,2023-07-19 00:00:00+00:00
+371,Lucas,Davis,customer371@example.com,+1-555-0371,Female,1994-11-16,Toronto,ON,Canada,10371,Premium,2024-03-01,2024-03-01 00:00:00+00:00
+372,Noah,Wilson,customer372@example.com,+1-555-0372,Male,1969-04-10,New York,NY,United States,10372,Small Business,2023-02-03,2023-02-03 00:00:00+00:00
+373,Zoe,Garcia,customer373@example.com,+1-555-0373,Non-binary,1997-10-24,Dallas,TX,United States,10373,Premium,2024-05-22,2024-05-22 00:00:00+00:00
+374,Avery,Davis,customer374@example.com,+1-555-0374,Non-binary,1985-09-27,New York,NY,United States,10374,Premium,2024-01-11,2024-01-11 00:00:00+00:00
+375,Emma,Patel,customer375@example.com,+1-555-0375,Male,1995-02-24,Dallas,TX,United States,10375,Consumer,2024-10-31,2024-10-31 00:00:00+00:00
+376,Noah,Lee,customer376@example.com,+1-555-0376,Non-binary,1990-02-15,Chicago,IL,United States,10376,Consumer,2023-05-01,2023-05-01 00:00:00+00:00
+377,Noah,Patel,customer377@example.com,+1-555-0377,Non-binary,1995-03-20,Chicago,IL,United States,10377,Consumer,2023-05-23,2023-05-23 00:00:00+00:00
+378,Liam,Johnson,customer378@example.com,+1-555-0378,Male,2002-05-20,Chicago,IL,United States,10378,Consumer,2024-07-05,2024-07-05 00:00:00+00:00
+379,Mia,Patel,customer379@example.com,+1-555-0379,Male,1985-09-22,London,ENG,United Kingdom,10379,Consumer,2023-04-08,2023-04-08 00:00:00+00:00
+380,Noah,Martinez,customer380@example.com,+1-555-0380,Male,1976-04-05,Dallas,TX,United States,10380,Small Business,2024-12-29,2024-12-29 00:00:00+00:00
+381,Mateo,Garcia,customer381@example.com,+1-555-0381,Male,1985-11-14,Dallas,TX,United States,10381,Small Business,2024-01-20,2024-01-20 00:00:00+00:00
+382,Liam,Lee,customer382@example.com,+1-555-0382,Female,1985-12-12,London,ENG,United Kingdom,10382,Small Business,2024-04-10,2024-04-10 00:00:00+00:00
+383,Mateo,Wilson,customer383@example.com,+1-555-0383,Male,1997-11-22,New York,NY,United States,10383,Small Business,2024-12-15,2024-12-15 00:00:00+00:00
+384,Emma,Brown,customer384@example.com,+1-555-0384,Non-binary,1995-04-16,Dallas,TX,United States,10384,Small Business,2023-10-02,2023-10-02 00:00:00+00:00
+385,Avery,Patel,customer385@example.com,+1-555-0385,Female,1976-10-28,London,ENG,United Kingdom,10385,Small Business,2024-05-11,2024-05-11 00:00:00+00:00
+386,Lucas,Patel,customer386@example.com,+1-555-0386,Male,1969-02-28,Toronto,ON,Canada,10386,Small Business,2023-06-11,2023-06-11 00:00:00+00:00
+387,Mateo,Brown,customer387@example.com,+1-555-0387,Male,1976-11-10,Dallas,TX,United States,10387,Small Business,2023-06-12,2023-06-12 00:00:00+00:00
+388,Mia,Johnson,customer388@example.com,+1-555-0388,Non-binary,1991-11-21,New York,NY,United States,10388,Consumer,2023-06-19,2023-06-19 00:00:00+00:00
+389,Avery,Smith,customer389@example.com,+1-555-0389,Male,1995-11-03,Dallas,TX,United States,10389,Consumer,2024-12-21,2024-12-21 00:00:00+00:00
+390,Lucas,Patel,customer390@example.com,+1-555-0390,Female,1976-10-08,New York,NY,United States,10390,Premium,2024-06-15,2024-06-15 00:00:00+00:00
+391,Mateo,Smith,customer391@example.com,+1-555-0391,Male,1975-07-23,Chicago,IL,United States,10391,Small Business,2023-05-16,2023-05-16 00:00:00+00:00
+392,Sofia,Martinez,customer392@example.com,+1-555-0392,Female,1974-02-11,New York,NY,United States,10392,Small Business,2024-01-12,2024-01-12 00:00:00+00:00
+393,Sofia,Davis,customer393@example.com,+1-555-0393,Male,1972-09-19,Dallas,TX,United States,10393,Premium,2023-01-09,2023-01-09 00:00:00+00:00
+394,Noah,Garcia,customer394@example.com,+1-555-0394,Female,1977-07-20,Dallas,TX,United States,10394,Small Business,2024-12-04,2024-12-04 00:00:00+00:00
+395,Mia,Brown,customer395@example.com,+1-555-0395,Female,1975-10-24,Dallas,TX,United States,10395,Small Business,2024-01-29,2024-01-29 00:00:00+00:00
+396,Ethan,Lee,customer396@example.com,+1-555-0396,Non-binary,1985-11-03,Dallas,TX,United States,10396,Premium,2023-09-12,2023-09-12 00:00:00+00:00
+397,Noah,Wilson,customer397@example.com,+1-555-0397,Non-binary,1986-12-01,London,ENG,United Kingdom,10397,Small Business,2024-11-05,2024-11-05 00:00:00+00:00
+398,Avery,Smith,customer398@example.com,+1-555-0398,Male,1980-12-13,London,ENG,United Kingdom,10398,Premium,2023-10-30,2023-10-30 00:00:00+00:00
+399,Mateo,Wilson,customer399@example.com,+1-555-0399,Female,1975-04-16,Toronto,ON,Canada,10399,Premium,2024-10-15,2024-10-15 00:00:00+00:00
+400,Liam,Wilson,customer400@example.com,+1-555-0400,Non-binary,1988-03-13,Chicago,IL,United States,10400,Small Business,2024-08-05,2024-08-05 00:00:00+00:00
+401,Avery,Johnson,customer401@example.com,+1-555-0401,Female,1998-02-01,Dallas,TX,United States,10401,Consumer,2024-08-24,2024-08-24 00:00:00+00:00
+402,Zoe,Martinez,customer402@example.com,+1-555-0402,Male,1971-07-17,New York,NY,United States,10402,Premium,2023-10-21,2023-10-21 00:00:00+00:00
+403,Sofia,Johnson,customer403@example.com,+1-555-0403,Female,1973-11-18,Toronto,ON,Canada,10403,Premium,2024-07-04,2024-07-04 00:00:00+00:00
+404,Liam,Martinez,customer404@example.com,+1-555-0404,Non-binary,1973-09-07,Chicago,IL,United States,10404,Premium,2023-06-09,2023-06-09 00:00:00+00:00
+405,Noah,Garcia,customer405@example.com,+1-555-0405,Male,1987-12-14,New York,NY,United States,10405,Consumer,2023-09-02,2023-09-02 00:00:00+00:00
+406,Sofia,Garcia,customer406@example.com,+1-555-0406,Female,1997-10-20,New York,NY,United States,10406,Small Business,2023-02-26,2023-02-26 00:00:00+00:00
+407,Zoe,Johnson,customer407@example.com,+1-555-0407,Female,1968-03-16,Dallas,TX,United States,10407,Premium,2023-12-22,2023-12-22 00:00:00+00:00
+408,Mateo,Patel,customer408@example.com,+1-555-0408,Male,1976-12-25,Chicago,IL,United States,10408,Premium,2023-10-03,2023-10-03 00:00:00+00:00
+409,Ethan,Garcia,customer409@example.com,+1-555-0409,Male,1985-09-03,Toronto,ON,Canada,10409,Premium,2023-09-27,2023-09-27 00:00:00+00:00
+410,Sofia,Brown,customer410@example.com,+1-555-0410,Female,2000-06-02,Toronto,ON,Canada,10410,Premium,2024-05-26,2024-05-26 00:00:00+00:00
+411,Zoe,Patel,customer411@example.com,+1-555-0411,Female,1974-10-22,Chicago,IL,United States,10411,Consumer,2023-04-29,2023-04-29 00:00:00+00:00
+412,Sofia,Kim,customer412@example.com,+1-555-0412,Female,1983-01-16,New York,NY,United States,10412,Small Business,2024-01-08,2024-01-08 00:00:00+00:00
+413,Liam,Johnson,customer413@example.com,+1-555-0413,Female,1994-04-11,London,ENG,United Kingdom,10413,Small Business,2023-09-12,2023-09-12 00:00:00+00:00
+414,Sofia,Smith,customer414@example.com,+1-555-0414,Non-binary,1991-02-17,London,ENG,United Kingdom,10414,Consumer,2024-11-20,2024-11-20 00:00:00+00:00
+415,Liam,Garcia,customer415@example.com,+1-555-0415,Non-binary,1993-02-15,New York,NY,United States,10415,Small Business,2023-10-17,2023-10-17 00:00:00+00:00
+416,Emma,Lee,customer416@example.com,+1-555-0416,Female,1968-06-07,Toronto,ON,Canada,10416,Premium,2023-10-26,2023-10-26 00:00:00+00:00
+417,Zoe,Smith,customer417@example.com,+1-555-0417,Female,1991-10-16,Toronto,ON,Canada,10417,Premium,2023-07-20,2023-07-20 00:00:00+00:00
+418,Avery,Brown,customer418@example.com,+1-555-0418,Female,1994-01-08,New York,NY,United States,10418,Small Business,2024-07-08,2024-07-08 00:00:00+00:00
+419,Mia,Davis,customer419@example.com,+1-555-0419,Female,1987-02-07,Toronto,ON,Canada,10419,Consumer,2024-06-26,2024-06-26 00:00:00+00:00
+420,Mia,Brown,customer420@example.com,+1-555-0420,Male,1985-02-02,Dallas,TX,United States,10420,Premium,2023-08-26,2023-08-26 00:00:00+00:00
+421,Mateo,Lee,customer421@example.com,+1-555-0421,Non-binary,1974-09-05,New York,NY,United States,10421,Small Business,2024-10-14,2024-10-14 00:00:00+00:00
+422,Emma,Brown,customer422@example.com,+1-555-0422,Male,1995-11-05,New York,NY,United States,10422,Small Business,2023-08-31,2023-08-31 00:00:00+00:00
+423,Noah,Kim,customer423@example.com,+1-555-0423,Non-binary,1988-08-09,Chicago,IL,United States,10423,Consumer,2023-08-28,2023-08-28 00:00:00+00:00
+424,Liam,Martinez,customer424@example.com,+1-555-0424,Female,1977-02-06,New York,NY,United States,10424,Small Business,2024-04-05,2024-04-05 00:00:00+00:00
+425,Emma,Garcia,customer425@example.com,+1-555-0425,Female,1990-04-15,London,ENG,United Kingdom,10425,Small Business,2023-11-12,2023-11-12 00:00:00+00:00
+426,Noah,Brown,customer426@example.com,+1-555-0426,Female,1987-12-23,Dallas,TX,United States,10426,Consumer,2024-09-09,2024-09-09 00:00:00+00:00
+427,Emma,Johnson,customer427@example.com,+1-555-0427,Female,1983-06-13,New York,NY,United States,10427,Consumer,2024-06-09,2024-06-09 00:00:00+00:00
+428,Mateo,Davis,customer428@example.com,+1-555-0428,Female,1993-08-18,New York,NY,United States,10428,Consumer,2024-07-17,2024-07-17 00:00:00+00:00
+429,Noah,Martinez,customer429@example.com,+1-555-0429,Male,1975-01-02,Dallas,TX,United States,10429,Consumer,2023-08-16,2023-08-16 00:00:00+00:00
+430,Lucas,Kim,customer430@example.com,+1-555-0430,Female,1984-02-01,New York,NY,United States,10430,Consumer,2023-03-08,2023-03-08 00:00:00+00:00
+431,Ethan,Martinez,customer431@example.com,+1-555-0431,Non-binary,1975-01-15,Chicago,IL,United States,10431,Consumer,2023-02-21,2023-02-21 00:00:00+00:00
+432,Sofia,Brown,customer432@example.com,+1-555-0432,Female,1999-01-13,Toronto,ON,Canada,10432,Small Business,2024-11-30,2024-11-30 00:00:00+00:00
+433,Ethan,Lee,customer433@example.com,+1-555-0433,Non-binary,1985-05-15,Dallas,TX,United States,10433,Consumer,2023-06-02,2023-06-02 00:00:00+00:00
+434,Avery,Garcia,customer434@example.com,+1-555-0434,Male,1986-08-14,Dallas,TX,United States,10434,Small Business,2024-07-17,2024-07-17 00:00:00+00:00
+435,Noah,Wilson,customer435@example.com,+1-555-0435,Female,1976-07-07,Toronto,ON,Canada,10435,Premium,2024-10-20,2024-10-20 00:00:00+00:00
+436,Ethan,Wilson,customer436@example.com,+1-555-0436,Male,1990-08-18,Toronto,ON,Canada,10436,Small Business,2024-05-11,2024-05-11 00:00:00+00:00
+437,Noah,Patel,customer437@example.com,+1-555-0437,Male,1985-03-01,Toronto,ON,Canada,10437,Premium,2023-11-23,2023-11-23 00:00:00+00:00
+438,Sofia,Garcia,customer438@example.com,+1-555-0438,Female,1998-09-12,New York,NY,United States,10438,Consumer,2024-08-21,2024-08-21 00:00:00+00:00
+439,Ethan,Martinez,customer439@example.com,+1-555-0439,Male,1985-09-27,Dallas,TX,United States,10439,Consumer,2023-02-27,2023-02-27 00:00:00+00:00
+440,Liam,Lee,customer440@example.com,+1-555-0440,Female,1979-04-19,Dallas,TX,United States,10440,Premium,2023-11-22,2023-11-22 00:00:00+00:00
+441,Emma,Kim,customer441@example.com,+1-555-0441,Male,1977-10-07,Chicago,IL,United States,10441,Premium,2024-05-19,2024-05-19 00:00:00+00:00
+442,Avery,Wilson,customer442@example.com,+1-555-0442,Male,1973-01-08,New York,NY,United States,10442,Consumer,2024-09-08,2024-09-08 00:00:00+00:00
+443,Sofia,Brown,customer443@example.com,+1-555-0443,Female,1989-10-07,New York,NY,United States,10443,Small Business,2023-05-14,2023-05-14 00:00:00+00:00
+444,Zoe,Brown,customer444@example.com,+1-555-0444,Female,1977-10-23,New York,NY,United States,10444,Consumer,2023-05-26,2023-05-26 00:00:00+00:00
+445,Liam,Kim,customer445@example.com,+1-555-0445,Female,1993-10-04,Chicago,IL,United States,10445,Small Business,2023-12-11,2023-12-11 00:00:00+00:00
+446,Zoe,Lee,customer446@example.com,+1-555-0446,Male,1999-11-11,Toronto,ON,Canada,10446,Premium,2023-06-28,2023-06-28 00:00:00+00:00
+447,Sofia,Kim,customer447@example.com,+1-555-0447,Non-binary,1979-07-10,Dallas,TX,United States,10447,Small Business,2024-12-06,2024-12-06 00:00:00+00:00
+448,Liam,Lee,customer448@example.com,+1-555-0448,Female,1993-10-02,New York,NY,United States,10448,Premium,2023-07-06,2023-07-06 00:00:00+00:00
+449,Mateo,Smith,customer449@example.com,+1-555-0449,Male,1974-08-05,London,ENG,United Kingdom,10449,Premium,2023-12-06,2023-12-06 00:00:00+00:00
+450,Liam,Davis,customer450@example.com,+1-555-0450,Female,1978-11-03,Chicago,IL,United States,10450,Premium,2024-12-26,2024-12-26 00:00:00+00:00
+451,Emma,Garcia,customer451@example.com,+1-555-0451,Non-binary,1981-04-23,Chicago,IL,United States,10451,Small Business,2023-03-11,2023-03-11 00:00:00+00:00
+452,Mia,Davis,customer452@example.com,+1-555-0452,Male,1971-07-15,New York,NY,United States,10452,Consumer,2024-03-05,2024-03-05 00:00:00+00:00
+453,Noah,Kim,customer453@example.com,+1-555-0453,Male,2002-07-04,Chicago,IL,United States,10453,Premium,2024-05-05,2024-05-05 00:00:00+00:00
+454,Mateo,Garcia,customer454@example.com,+1-555-0454,Male,1970-05-01,New York,NY,United States,10454,Small Business,2023-11-23,2023-11-23 00:00:00+00:00
+455,Mateo,Brown,customer455@example.com,+1-555-0455,Non-binary,1992-03-24,Dallas,TX,United States,10455,Premium,2023-03-18,2023-03-18 00:00:00+00:00
+456,Sofia,Lee,customer456@example.com,+1-555-0456,Male,1998-12-01,London,ENG,United Kingdom,10456,Premium,2024-03-17,2024-03-17 00:00:00+00:00
+457,Mia,Wilson,customer457@example.com,+1-555-0457,Non-binary,1971-02-11,Dallas,TX,United States,10457,Consumer,2023-07-30,2023-07-30 00:00:00+00:00
+458,Mateo,Patel,customer458@example.com,+1-555-0458,Male,1984-11-10,London,ENG,United Kingdom,10458,Consumer,2023-11-01,2023-11-01 00:00:00+00:00
+459,Avery,Martinez,customer459@example.com,+1-555-0459,Female,2003-08-05,London,ENG,United Kingdom,10459,Small Business,2023-02-25,2023-02-25 00:00:00+00:00
+460,Sofia,Johnson,customer460@example.com,+1-555-0460,Female,1998-04-04,Chicago,IL,United States,10460,Consumer,2023-01-27,2023-01-27 00:00:00+00:00
+461,Lucas,Johnson,customer461@example.com,+1-555-0461,Female,1975-05-26,Toronto,ON,Canada,10461,Small Business,2024-02-12,2024-02-12 00:00:00+00:00
+462,Sofia,Davis,customer462@example.com,+1-555-0462,Female,1992-03-12,London,ENG,United Kingdom,10462,Small Business,2024-01-26,2024-01-26 00:00:00+00:00
+463,Ethan,Patel,customer463@example.com,+1-555-0463,Female,1996-08-09,Chicago,IL,United States,10463,Small Business,2023-08-20,2023-08-20 00:00:00+00:00
+464,Ethan,Smith,customer464@example.com,+1-555-0464,Non-binary,1973-11-12,New York,NY,United States,10464,Small Business,2024-07-08,2024-07-08 00:00:00+00:00
+465,Lucas,Lee,customer465@example.com,+1-555-0465,Female,1992-09-14,New York,NY,United States,10465,Premium,2024-07-02,2024-07-02 00:00:00+00:00
+466,Ethan,Wilson,customer466@example.com,+1-555-0466,Non-binary,1987-02-13,Toronto,ON,Canada,10466,Premium,2023-02-05,2023-02-05 00:00:00+00:00
+467,Sofia,Smith,customer467@example.com,+1-555-0467,Female,1977-02-25,London,ENG,United Kingdom,10467,Consumer,2024-04-04,2024-04-04 00:00:00+00:00
+468,Noah,Kim,customer468@example.com,+1-555-0468,Non-binary,1970-07-03,Dallas,TX,United States,10468,Small Business,2024-11-30,2024-11-30 00:00:00+00:00
+469,Mia,Wilson,customer469@example.com,+1-555-0469,Male,1988-12-26,Chicago,IL,United States,10469,Consumer,2023-03-10,2023-03-10 00:00:00+00:00
+470,Ethan,Lee,customer470@example.com,+1-555-0470,Non-binary,1988-05-17,London,ENG,United Kingdom,10470,Consumer,2024-04-14,2024-04-14 00:00:00+00:00
+471,Ethan,Lee,customer471@example.com,+1-555-0471,Female,1975-07-05,Toronto,ON,Canada,10471,Premium,2023-06-01,2023-06-01 00:00:00+00:00
+472,Mia,Johnson,customer472@example.com,+1-555-0472,Male,1974-05-28,New York,NY,United States,10472,Small Business,2024-07-02,2024-07-02 00:00:00+00:00
+473,Sofia,Lee,customer473@example.com,+1-555-0473,Non-binary,1998-01-06,Toronto,ON,Canada,10473,Small Business,2023-10-10,2023-10-10 00:00:00+00:00
+474,Avery,Davis,customer474@example.com,+1-555-0474,Male,1970-07-11,Toronto,ON,Canada,10474,Consumer,2024-12-08,2024-12-08 00:00:00+00:00
+475,Emma,Davis,customer475@example.com,+1-555-0475,Non-binary,1969-06-27,Chicago,IL,United States,10475,Small Business,2023-11-07,2023-11-07 00:00:00+00:00
+476,Emma,Martinez,customer476@example.com,+1-555-0476,Non-binary,1982-03-10,New York,NY,United States,10476,Small Business,2024-03-29,2024-03-29 00:00:00+00:00
+477,Lucas,Wilson,customer477@example.com,+1-555-0477,Male,1980-08-07,New York,NY,United States,10477,Premium,2024-02-21,2024-02-21 00:00:00+00:00
+478,Zoe,Martinez,customer478@example.com,+1-555-0478,Female,2000-03-03,New York,NY,United States,10478,Premium,2023-11-15,2023-11-15 00:00:00+00:00
+479,Noah,Patel,customer479@example.com,+1-555-0479,Male,1969-03-07,London,ENG,United Kingdom,10479,Consumer,2023-07-25,2023-07-25 00:00:00+00:00
+480,Lucas,Wilson,customer480@example.com,+1-555-0480,Male,1991-12-07,New York,NY,United States,10480,Small Business,2023-10-08,2023-10-08 00:00:00+00:00
+481,Lucas,Kim,customer481@example.com,+1-555-0481,Male,1969-04-12,New York,NY,United States,10481,Premium,2024-05-15,2024-05-15 00:00:00+00:00
+482,Mateo,Johnson,customer482@example.com,+1-555-0482,Female,2003-06-12,London,ENG,United Kingdom,10482,Small Business,2023-06-17,2023-06-17 00:00:00+00:00
+483,Noah,Smith,customer483@example.com,+1-555-0483,Non-binary,1971-03-28,Toronto,ON,Canada,10483,Consumer,2024-08-08,2024-08-08 00:00:00+00:00
+484,Avery,Davis,customer484@example.com,+1-555-0484,Female,1985-11-14,Dallas,TX,United States,10484,Consumer,2024-06-09,2024-06-09 00:00:00+00:00
+485,Emma,Martinez,customer485@example.com,+1-555-0485,Male,1968-04-09,Dallas,TX,United States,10485,Small Business,2024-09-14,2024-09-14 00:00:00+00:00
+486,Zoe,Lee,customer486@example.com,+1-555-0486,Male,1997-05-07,Chicago,IL,United States,10486,Small Business,2024-04-22,2024-04-22 00:00:00+00:00
+487,Zoe,Lee,customer487@example.com,+1-555-0487,Non-binary,1974-01-17,London,ENG,United Kingdom,10487,Small Business,2024-11-09,2024-11-09 00:00:00+00:00
+488,Liam,Johnson,customer488@example.com,+1-555-0488,Non-binary,1987-11-04,Chicago,IL,United States,10488,Consumer,2024-05-08,2024-05-08 00:00:00+00:00
+489,Emma,Smith,customer489@example.com,+1-555-0489,Female,1985-05-21,Chicago,IL,United States,10489,Premium,2024-12-29,2024-12-29 00:00:00+00:00
+490,Liam,Kim,customer490@example.com,+1-555-0490,Non-binary,1983-01-26,London,ENG,United Kingdom,10490,Small Business,2024-09-06,2024-09-06 00:00:00+00:00
+491,Mia,Patel,customer491@example.com,+1-555-0491,Non-binary,1999-05-09,New York,NY,United States,10491,Small Business,2024-03-04,2024-03-04 00:00:00+00:00
+492,Zoe,Davis,customer492@example.com,+1-555-0492,Non-binary,1980-06-24,London,ENG,United Kingdom,10492,Consumer,2024-12-31,2024-12-31 00:00:00+00:00
+493,Zoe,Kim,customer493@example.com,+1-555-0493,Male,2000-05-28,Chicago,IL,United States,10493,Premium,2023-06-24,2023-06-24 00:00:00+00:00
+494,Zoe,Kim,customer494@example.com,+1-555-0494,Non-binary,1998-03-24,New York,NY,United States,10494,Premium,2023-09-22,2023-09-22 00:00:00+00:00
+495,Emma,Martinez,customer495@example.com,+1-555-0495,Male,1973-04-12,Chicago,IL,United States,10495,Premium,2023-08-17,2023-08-17 00:00:00+00:00
+496,Lucas,Patel,customer496@example.com,+1-555-0496,Non-binary,1984-10-10,Chicago,IL,United States,10496,Consumer,2024-04-19,2024-04-19 00:00:00+00:00
+497,Mia,Wilson,customer497@example.com,+1-555-0497,Male,1972-08-07,London,ENG,United Kingdom,10497,Consumer,2024-05-27,2024-05-27 00:00:00+00:00
+498,Mia,Lee,customer498@example.com,+1-555-0498,Male,1971-03-05,Toronto,ON,Canada,10498,Small Business,2023-07-25,2023-07-25 00:00:00+00:00
+499,Liam,Kim,customer499@example.com,+1-555-0499,Male,1988-12-06,Dallas,TX,United States,10499,Small Business,2023-03-24,2023-03-24 00:00:00+00:00
+500,Ethan,Kim,customer500@example.com,+1-555-0500,Male,1968-08-09,New York,NY,United States,10500,Consumer,2023-08-03,2023-08-03 00:00:00+00:00

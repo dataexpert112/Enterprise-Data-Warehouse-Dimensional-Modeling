@@ -1,0 +1,20 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: customers
+      - name: orders
+      - name: order_items
+      - name: products
+      - name: categories
+      - name: payments
+      - name: inventory
+      - name: stores
+      - name: warehouses
+      - name: shipments
+  - name: facts
+    schema: facts
+    tables:
+      - name: fact_sales
+      - name: fact_orders

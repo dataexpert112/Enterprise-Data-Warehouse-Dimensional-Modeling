@@ -1,0 +1,6 @@
+store_id,store_name,city,state,country,region,store_type
+1,Store 1,New York,NY,United States,East,Hybrid
+2,Store 2,Dallas,TX,United States,South,Hybrid
+3,Store 3,Chicago,IL,United States,Central,Hybrid
+4,Store 4,Toronto,ON,Canada,North,Hybrid
+5,Store 5,London,ENG,United Kingdom,Europe,Hybrid
